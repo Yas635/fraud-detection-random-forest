@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+# Jeu de données (~150 Mo, dépasse la limite de GitHub)
+data/*.csv
